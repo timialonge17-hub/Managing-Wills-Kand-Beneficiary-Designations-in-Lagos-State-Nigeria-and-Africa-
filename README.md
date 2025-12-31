@@ -1,0 +1,2 @@
+# Managing-Wills-Kand-Beneficiary-Designations-in-Lagos-State-Nigeria-and-Africa-
+A system and process flow for managing wills and land-beneficiary designations using blockchain technologies. The design integrates government e-affidavit platforms, permissioned distributed ledgers, off-chain permanent storage, public-chain anchoring, and smart-contract-driven access release triggered by verified death events.
